@@ -1,0 +1,188 @@
+body
+{
+background-color:#080D20;
+}
+
+h1, h2, h3, p
+{
+	font-family: tahoma, arial;
+	padding:2px;
+	color: #FFFFFF;
+	
+}
+
+p
+{
+	font-size:23px
+}
+
+section
+{
+	background-color:#080D20;
+}
+
+footer
+{
+	padding: 2px;
+	margin-top: 45px;
+background-color:#000055;
+font-family: tahoma, arial;
+	padding:2px;
+	color:#FFFFFF;
+	text-align:center;
+	border: 2px solid white;
+}
+
+a{
+	color: #38BDF8
+	text-decoration: nome
+}
+
+a:visited {
+	color: #A78BFA;
+	
+}
+
+a:hover {
+	color: #FFFFFF;
+	text-decoration: underline;
+	
+}
+
+a:active {
+	color: #00FFFF;
+	
+}
+
+.apresentação {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+	margin: 30px 10px;
+
+}
+
+.apresentação img {
+	
+width: 180px;
+height: 180px;
+border: 2px solid white;
+padding: 10px;
+object-fit:contain;
+
+}
+
+.texto {
+	color: white;
+	
+}
+
+.texto p {
+	font-size: 21px;
+	max-width: 1000px;
+	
+}
+
+.texto h3 {
+	font-size: 21px;
+	
+}
+
+section video {
+    margin-top: 60px;
+	border: 2px solid white;
+}
+
+#mercurio {
+    width:510px;
+    height: auto;
+}
+
+#venus {
+    width: 500px;
+    height: auto;
+}
+
+#terra {
+    width: 510px;
+    height: auto;
+}
+
+#marte {
+    width: 500px;
+    height: auto;
+}
+
+.conteudo-marte {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#marte {
+    width: 500px;
+    height: auto;
+}
+
+.info-canion {
+    max-width: 400px;
+}
+
+
+.sublinhado {
+    text-decoration: underline;
+}
+
+.contorno {
+    border: 2px solid white;
+    display: inline-block;
+    padding: 5px 10px;
+}
+
+#jupiter {
+    width: 480px;
+    height: auto;
+}
+
+	ul {
+	height:auto;
+	padding:8px 0px;
+	margin:0px;
+
+	}
+
+li {
+	display:inline;
+	padding: 30px;
+	margin: 0px
+	
+}
+
+a {
+	text-decoration:none;
+	padding:8px 8px 8px;
+}
+
+@media all and (min-widht:960px)
+{
+	
+	body 
+	{ width:960px;
+	margin:auto;	
+	}	
+}
+
+@media all and (max-widht:640px)
+{
+
+nav
+{
+	height:100%;	
+}
+
+li{
+	display:block;
+	padding:10px;
+	margin:0px;
+	}
+}
